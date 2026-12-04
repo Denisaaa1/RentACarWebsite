@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #0b0b0e;
+    color: white;
+}
+
+span {
+    color: #e51919;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #09090b;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+nav a.active,
+nav a:hover {
+    background-color: #e51919;
+}
+
+.hero {
+    height: 300px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    background: #0b0b0e;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    font-style: italic;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    color: #ccc;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.btn {
+    background-color: #e51919;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #ff2424;
+}
+
+.cars-section {
+    padding: 50px 8% 70px;
+    text-align: center;
+}
+
+.cars-section h2 {
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.cars-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #141418;
+    border: 1px solid #262626;
+    border-radius: 18px;
+    padding: 18px;
+    width: 23%;
+    min-width: 240px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #e51919;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.card p b {
+    color: white;
+}
+
+.btn-small {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 6px 12px;
+    border: 1px solid #e51919;
+    border-radius: 15px;
+}
+
+.btn-small:hover {
+    background-color: #e51919;
+}
