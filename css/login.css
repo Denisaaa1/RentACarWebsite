@@ -24,7 +24,7 @@ body {
 
 .logo {
     text-align: center;
-    color: #123793;
+    color: #e51919;
     font-size: 28px;
     font-weight: bold;
     margin-bottom: 15px;
@@ -62,7 +62,7 @@ input {
 button {
     width: 100%;
     padding: 13px;
-    background: #123793;
+    background: #e51919;
     color: white;
     border: none;
     border-radius: 7px;
@@ -72,7 +72,7 @@ button {
 }
 
 button:hover {
-    background: #123793;
+    background: #e51919;
 }
 
 .signup {
@@ -83,6 +83,6 @@ button:hover {
 }
 
 .signup a {
-    color: #123793;
+    color: #e51919;
     text-decoration: none;
 }
