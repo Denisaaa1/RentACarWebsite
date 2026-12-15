@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #0b0b0e;
+    color: white;
+}
+
+span {
+    color: #e51919;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #09090b;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+nav a.active,
+nav a:hover {
+    background-color: #e51919;
+}
+
+.cars-section {
+    padding: 20px 8% 60px;
+    text-align: center;
+}
+
+.cars-section h2 {
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.car-category {
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+.car-category h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-decoration: underline;
+    text-decoration-color: #e51919;
+    color: #e51919;
+}
+
+.slider-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    gap: 12px;
+    transition: 0.5s;
+}
+
+.car-card {
+    flex: 0 0 calc((100% - 24px) / 3);
+    height: 125px;
+    background-color: #141418;
+    border: 1px solid #444;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 8px;
+}
+
+.car-card:hover {
+    border-color: #e51919;
+}
+
+.car-card img {
+    width: 65%;
+    height: 100px;
+    object-fit: contain;
+}
+
+.car-card h4 {
+    font-size: 14px;
+}
+
+.arrow {
+    background-color: transparent;
+    color: white;
+    border: 2px solid #aaa;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.arrow:hover {
+    background-color: #e51919;
+    border-color: #e51919;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 5px;
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+
+    .cars-section {
+        padding: 25px 4%;
+    }
+
+    .car-card {
+        flex: 0 0 calc((100% - 12px) / 2);
+    }
+}
+
+@media (max-width: 480px) {
+    .car-card {
+        flex: 0 0 100%;
+    }
+
+    .cars-section h2 {
+        font-size: 26px;
+    }
+
+    .car-card h4 {
+        font-size: 13px;
+    }
+}

@@ -163,3 +163,57 @@ nav a:hover {
 .btn-small:hover {
     background-color: #e51919;
 }
+
+footer.site-footer {
+    background-color: #0f0f12;
+    border-top: 2px solid #ff1e27;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-logo span {
+    color: #ff1e27;
+}
+
+.footer-content p {
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 12px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #ff1e27;
+}
+
+.footer-content .copyright {
+    color: #555;
+    font-size: 12px;
+    margin-top: 15px;
+    border-top: 1px solid #1a1a22;
+    padding-top: 15px;
+}

@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent A Car</title>
+    <link rel="stylesheet" href="css/Cars.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">RENT <span>A CAR</span></div>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="cars.html" class="active">Cars</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="myaccount.html">My Account</a>
+        </nav>
+    </header>
+
+    <section class="cars-section">
+
+        <h2>Our <span>Cars</span></h2>
+        <p class="subtitle">Choose from our top selection of premium vehicles.</p>
+
+        <div class="car-category">
+            <h3>Economic Cars</h3>
+
+            <div class="slider-container">
+
+                <button class="arrow" onclick="moveSlide('economic', -1)">❮</button>
+
+                <div class="slider">
+                    <div class="slider-track" id="economic">
+
+                        <div class="car-card">
+                            <img src="image/E1.jpeg" alt="Volkswagen Golf">
+                            <h4>Volkswagen Golf</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/E2.jpeg" alt="Renault Clio">
+                            <h4>Renault Clio</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/E3.jpeg" alt="Toyota Yaris">
+                            <h4>Toyota Yaris</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/E4.jpeg" alt="Ford Fiesta">
+                            <h4>Ford Fiesta</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/E5.jpeg" alt="Volkswagen Polo">
+                            <h4>Volkswagen Polo</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/E6.jpeg" alt="Opel Corsa">
+                            <h4>Opel Corsa</h4>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="arrow" onclick="moveSlide('economic', 1)">❯</button>
+
+            </div>
+        </div>
+
+
+        <div class="car-category">
+            <h3>Luxury Cars</h3>
+
+            <div class="slider-container">
+
+                <button class="arrow" onclick="moveSlide('luxury', -1)">❮</button>
+
+                <div class="slider">
+                    <div class="slider-track" id="luxury">
+
+                        <div class="car-card">
+                            <img src="image/Rs6.jpg" alt="Audi RS6">
+                            <h4>Audi RS6</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/M5.jpg" alt="BMW M5">
+                            <h4>BMW M5</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/SClass.jpg" alt="Mercedes S-Class">
+                            <h4>Mercedes S-Class</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/A8.jpeg" alt="Audi A8">
+                            <h4>Audi A8</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/Bmw7.jpeg" alt="BMW 7 Series">
+                            <h4>BMW 7 Series</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/Porsche.jpeg" alt="Porsche Panamera">
+                            <h4>Porsche Panamera</h4>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="arrow" onclick="moveSlide('luxury', 1)">❯</button>
+
+            </div>
+        </div>
+
+
+        <div class="car-category">
+            <h3>Campers</h3>
+
+            <div class="slider-container">
+
+                <button class="arrow" onclick="moveSlide('campers', -1)">❮</button>
+
+                <div class="slider">
+                    <div class="slider-track" id="campers">
+
+                        <div class="car-card">
+                            <img src="image/C1.jpeg" alt="VW California Camper">
+                            <h4>VW California Camper</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/C2.jpeg" alt="Mercedes Sprinter">
+                            <h4>Mercedes Sprinter</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/C3.jpeg" alt="Ford Transit Nugget">
+                            <h4>Ford Transit Nugget</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/C4.jpeg" alt="VW Crafter">
+                            <h4>VW Crafter</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/C5.jpeg" alt="Fiat Ducato">
+                            <h4>Fiat Ducato</h4>
+                        </div>
+
+                        <div class="car-card">
+                            <img src="image/C6.jpeg" alt="Mercedes Marco Polo">
+                            <h4>Mercedes Marco Polo</h4>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="arrow" onclick="moveSlide('campers', 1)">❯</button>
+
+            </div>
+        </div>
+
+    </section>
+
+    <script src="js/Cars.js"></script>
+
+</body>
+</html>
