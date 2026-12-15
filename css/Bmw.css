@@ -207,3 +207,43 @@ header {
         width: 45%;
     }
 }
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        margin-left: 0;
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+}

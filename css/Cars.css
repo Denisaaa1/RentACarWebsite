@@ -168,3 +168,67 @@ nav a:hover {
         font-size: 13px;
     }
 }
+
+footer {
+background-color: #111113;
+color: white;
+text-align: center;
+padding: 35px 20px 20px;
+margin-top: 60px;
+border-top: 1px solid #27272a;
+}
+
+footer h3 {
+margin: 0 0 10px 0;
+font-size: 22px;
+}
+
+footer span {
+color: red;
+}
+
+footer p {
+color: lightgray;
+font-size: 14px;
+margin: 0 0 20px 0;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        margin-left: 0;
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+}
