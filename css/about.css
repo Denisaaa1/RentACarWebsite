@@ -122,3 +122,56 @@ left: 10px;
 .slider button:last-of-type {
 right: 10px;
 }
+
+footer {
+background-color: #111113;
+color: white;
+text-align: center;
+padding: 35px 20px 20px;
+margin-top: 60px;
+border-top: 1px solid #27272a;
+}
+
+footer h3 {
+margin: 0 0 10px 0;
+font-size: 22px;
+}
+
+footer span {
+color: red;
+}
+
+footer p {
+color: lightgray;
+font-size: 14px;
+margin: 0 0 20px 0;
+}
+
+.social-icons {
+margin-bottom: 20px;
+}
+
+.social-icons a {
+display: inline-block;
+width: 40px;
+height: 40px;
+line-height: 40px;
+margin: 0 8px;
+background-color: #222;
+color: white;
+border-radius: 50%;
+font-size: 18px;
+text-decoration: none;
+}
+
+.social-icons a:hover {
+background-color: red;
+}
+
+.copy {
+border-top: 1px solid #27272a;
+padding-top: 15px;
+color: gray;
+font-size: 13px;
+margin-bottom: 0;
+}

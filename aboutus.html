@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <header>
@@ -17,9 +19,8 @@
             <a href="myaccount.html">My Account</a>
         </nav>
     </header>
-   
-     <div class="main">
 
+    <div class="main">
         <div class="left">
             <h4>ABOUT US</h4>
 
@@ -38,20 +39,28 @@
             </div>
         </div>
 
-        
-    <div class="slider">
+        <div class="slider">
+            <img id="car" src="image/car1.png">
 
-        <img id="car" src="image/car1.png">
-
-        <button onclick="prev()">❮</button>
-        <button onclick="next()">❯</button>
-
+            <button onclick="prev()">❮</button>
+            <button onclick="next()">❯</button>
+        </div>
     </div>
 
+    <script src="js/about.js"></script>
 
-    </div>
+    <footer>
+        <h3>RENT <span>A CAR</span></h3>
+        <p>Premium vehicles, easy booking and trusted driving experience.</p>
 
-    <script src="js/about.js"></script> 
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
 
+        <p class="copy">&copy; 2026 Rent A Car. All rights reserved.</p>
+    </footer>
 </body>
 </html>
